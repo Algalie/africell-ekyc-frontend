@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "eKYC Africell SL",
+    "slug": "afrilogin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logonav.png",
+    "scheme": "ekyc",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/africellLogo_777x237_white.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#a01775"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.africell.ekyc"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logonav.png",
+        "backgroundColor": "#a01775"
+      },
+      "package": "com.africell.ekyc",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/logonav.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow eKYC to access your camera"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow eKYC to access your photos"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6d3f7f80-3a23-4ffc-8fb5-f82ea1c9865d"
+      }
+    }
+  }
+}
